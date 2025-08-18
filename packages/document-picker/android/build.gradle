@@ -38,6 +38,9 @@ android {
     if (agpVersion.tokenize('.')[0].toInteger() >= 7) {
       namespace "com.reactnativedocumentpicker"
     }
+    buildFeatures {
+      buildConfig = true
+    }
     compileSdkVersion getExtOrIntegerDefault('compileSdkVersion')
 
     // Used to override the NDK path/version on internal CI or by allowing
