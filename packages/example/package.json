@@ -28,7 +28,7 @@
   },
   "homepage": "https://github.com/react-native-documents/sponsors-only#readme",
   "devDependencies": {
-    "@react-native-community/cli": "^16.0.2",
+    "@react-native-community/cli": "^17.0.1",
     "@react-native/metro-config": "^0.77.0",
     "@types/invariant": "^2.2.37",
     "@types/jasmine": "^5.1.5",
